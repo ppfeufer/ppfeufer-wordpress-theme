@@ -1,14 +1,18 @@
 /*!
  * Theme Name: ppfeufer.de WordPress Theme
  * Theme URI: https://github.com/ppfeufer/ppfeufer-wordpress-theme
+ * Template: generatepress
  * Description: WordPress Theme for My Own Website - ppfeufer.de (Child-Theme for GeneratePress)
- * Version: 2.2.0
  * Author: H. Peter Pfeufer
  * Author URI: https://ppfeufer.de
- * License: GNU General Public License v3.0
+ * Version: 2.2.0
+ * Requires at least: 6.6
+ * Tested up to: 7.3
+ * Requires PHP: 8.4
+ * License: GNU General Public License v3.0 or later
  * License URI: https://github.com/ppfeufer/ppfeufer-wordpress-theme/blob/master/LICENSE
- * Tags: responsive
  * Text Domain: ppfeufer
  * Domain Path: /l10n
- * Template: generatepress
+ * Tags: responsive
+ * Copyright: 2007-2026 H. Peter Pfeufer
  */
